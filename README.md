@@ -1,42 +1,28 @@
-[h1]EHM Pixel Faces[/h1]
-Pixel-art faces for every player in your Eastside Hockey Manager save, including all the newgens your save creates every season. Faces are made from your own save, so it works with any roster, database or era.
+EHM PIXEL FACES
+===============
+Pixel-art faces for every player in Eastside Hockey Manager, made from YOUR save,
+so it works with any roster, database or era, and with the new players (newgens)
+your save creates every season.
 
-[list]
-[*]Every player gets his own face, and always the same one.
-[*]Real-photo face packs are never touched: pixel faces only fill in players with no picture.
-[*]New players get faces automatically when you start the game. No exporting, no Editor.
-[/list]
+- A player always gets the same face (it comes from his name and birth date).
+- It never replaces a picture you already have, so real-photo face packs win;
+  pixel faces only fill in players who have no picture.
 
-[h2]Setup (do these in order, once)[/h2]
-[olist]
-[*][b]Install Python.[/b] If you already have Anaconda, skip this step. Otherwise install Python 3 from python.org and tick [i]"Add python.exe to PATH"[/i] during setup. Then open Command Prompt and run:
-[code]pip install pillow numpy[/code]
-[*][b]Subscribe[/b] to this item and let Steam download it.
-[*][b]Turn off compressed saves.[/b] In EHM go to Preferences, untick [i]Save Compressed[/i], then load your career and save it once. The mod can only read uncompressed saves.
-[*][b]Find the mod folder.[/b] It's in your Steam library at:
-[code]Steam\steamapps\workshop\content\301120\<this item's number>[/code]
-The item number is the number at the end of this page's web address.
-[*][b]Set the launch option.[/b] In Steam, right-click Eastside Hockey Manager > Properties > General > Launch Options and paste this, with your folder path from step 4:
-[code]"C:\Program Files (x86)\Steam\steamapps\workshop\content\301120\ITEMNUMBER\EHM Faces Launcher.bat" %command%[/code]
-[*][b]Press Play.[/b] A small window says "Updating EHM faces...", then the game opens.
-[/olist]
+SETUP (once)
+1. In EHM: Preferences > turn OFF "Save Compressed". Save your game.
+2. In Steam: right-click Eastside Hockey Manager > Properties > General >
+   Launch Options, and paste (with the real path to this folder):
+     "C:\path\to\EHM Pixel Faces\EHM Faces Launcher.bat" %command%
+   For a Workshop subscription the folder is
+     ...\Steam\steamapps\workshop\content\301120\<item number>
+3. Press Play.
 
-[h2]What to expect[/h2]
-[list]
-[*][b]First launch on a save:[/b] thousands of faces get drawn. This carries on in the background for a few minutes while you play, and faces appear as they're made.
-[*][b]Every launch after that:[/b] only new players get faces, which takes a few seconds.
-[*][b]New players during a season:[/b] they get faces the next time you save, quit and press Play.
-[*]The mod always reads your [b]most recently saved uncompressed[/b] game.
-[*]If anything goes wrong, the faces step is skipped and the game starts normally.
-[/list]
+WHAT HAPPENS WHEN YOU PRESS PLAY
+Your newest uncompressed save is read and every player without a picture gets a
+face in <EHM install>\data\pictures\players, then the game starts. The first run
+on a new save draws thousands of faces, so it keeps going in the background while
+you play (a few minutes); after that each launch takes a few seconds. If anything goes wrong, the faces are skipped and the game starts anyway.
+New players get their faces the next time you save, quit and press Play.
 
-[h2]Troubleshooting[/h2]
-[list]
-[*][b]No window appears when you press Play:[/b] check the launch option. The quotes around the path and the [i]%command%[/i] at the end are both needed.
-[*][b]The window says "No uncompressed save found":[/b] repeat step 3.
-[*][b]The window closes with a Python error:[/b] repeat step 1 and make sure Pillow and numpy installed.
-[*][b]Faces not showing in-game:[/b] check that pictures are appearing in [i]Eastside Hockey Manager\data\pictures\players[/i].
-[/list]
-
-[h2]Removing it[/h2]
-Clear the launch option and unsubscribe. The faces already made stay in [i]data\pictures\players[/i]. Delete them from there if you want them gone.
+NEEDS
+Python 3 with Pillow and numpy (Anaconda has both; or: pip install pillow numpy).
