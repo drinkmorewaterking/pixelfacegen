@@ -8,10 +8,6 @@ Pixel-art faces for every player in your **Eastside Hockey Manager** save, inclu
 - Other face packs always win: players with a picture in a subscribed Workshop face pack (or already in your players folder) are skipped, and if a pack adds a player later, his pixel face is removed so the real picture shows.
 - New players get faces automatically when you start the game. No exporting, no Editor.
 
-<details>
-<summary>More sample faces</summary>
-
-![Sample faces](docs/preview.png)
 
 </details>
 
