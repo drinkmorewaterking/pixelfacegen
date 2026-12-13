@@ -13,8 +13,7 @@ SETUP (once)
 2. In Steam: right-click Eastside Hockey Manager > Properties > General >
    Launch Options, and paste (with the real path to this folder):
      "C:\path\to\EHM Pixel Faces\EHM Faces Launcher.bat" %command%
-   For a Workshop subscription the folder is
-     ...\Steam\steamapps\workshop\content\301120\<item number>
+
 3. Press Play.
 
 WHAT HAPPENS WHEN YOU PRESS PLAY
