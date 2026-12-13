@@ -25,4 +25,5 @@ you play (a few minutes); after that each launch takes a few seconds. If anythin
 New players get their faces the next time you save, quit and press Play.
 
 NEEDS
-Python 3 with Pillow and numpy (Anaconda has both; or: pip install pillow numpy).
+Python 3 (python.org or Anaconda). The launcher installs Pillow and numpy by
+itself the first time you press Play.
