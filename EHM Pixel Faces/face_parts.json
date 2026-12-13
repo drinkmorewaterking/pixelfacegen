@@ -1,0 +1,4899 @@
+{
+ "version": 1,
+ "grid": {
+  "w": 51,
+  "h": 65,
+  "scale": 3,
+  "out_w": 157,
+  "out_h": 200,
+  "cx": 25
+ },
+ "colors": {
+  "outline": [
+   12,
+   10,
+   16
+  ],
+  "white": [
+   255,
+   255,
+   255
+  ],
+  "pupil": [
+   24,
+   20,
+   40
+  ]
+ },
+ "skins": [
+  [
+   [
+    255,
+    220,
+    186
+   ],
+   [
+    232,
+    176,
+    140
+   ],
+   [
+    255,
+    238,
+    214
+   ]
+  ],
+  [
+   [
+    246,
+    196,
+    150
+   ],
+   [
+    212,
+    150,
+    110
+   ],
+   [
+    255,
+    220,
+    186
+   ]
+  ],
+  [
+   [
+    228,
+    164,
+    112
+   ],
+   [
+    190,
+    120,
+    80
+   ],
+   [
+    246,
+    196,
+    150
+   ]
+  ],
+  [
+   [
+    178,
+    112,
+    70
+   ],
+   [
+    140,
+    80,
+    50
+   ],
+   [
+    206,
+    140,
+    96
+   ]
+  ],
+  [
+   [
+    126,
+    76,
+    50
+   ],
+   [
+    96,
+    54,
+    36
+   ],
+   [
+    156,
+    100,
+    70
+   ]
+  ],
+  [
+   [
+    86,
+    50,
+    36
+   ],
+   [
+    62,
+    34,
+    26
+   ],
+   [
+    116,
+    72,
+    52
+   ]
+  ],
+  [
+   [
+    80,
+    170,
+    110
+   ],
+   [
+    50,
+    126,
+    84
+   ],
+   [
+    130,
+    210,
+    150
+   ]
+  ],
+  [
+   [
+    236,
+    110,
+    170
+   ],
+   [
+    196,
+    70,
+    130
+   ],
+   [
+    255,
+    160,
+    200
+   ]
+  ],
+  [
+   [
+    214,
+    50,
+    70
+   ],
+   [
+    160,
+    30,
+    54
+   ],
+   [
+    246,
+    100,
+    110
+   ]
+  ],
+  [
+   [
+    150,
+    150,
+    160
+   ],
+   [
+    108,
+    108,
+    122
+   ],
+   [
+    196,
+    196,
+    206
+   ]
+  ],
+  [
+   [
+    90,
+    140,
+    230
+   ],
+   [
+    60,
+    96,
+    190
+   ],
+   [
+    140,
+    180,
+    255
+   ]
+  ],
+  [
+   [
+    150,
+    100,
+    210
+   ],
+   [
+    110,
+    66,
+    170
+   ],
+   [
+    190,
+    150,
+    240
+   ]
+  ]
+ ],
+ "skin_natural_count": 6,
+ "skin_natural_weights": [
+  3,
+  4,
+  3,
+  2,
+  2,
+  1.5
+ ],
+ "hairs": [
+  [
+   [
+    36,
+    30,
+    34
+   ],
+   [
+    16,
+    12,
+    16
+   ],
+   [
+    80,
+    70,
+    84
+   ]
+  ],
+  [
+   [
+    90,
+    56,
+    34
+   ],
+   [
+    60,
+    36,
+    22
+   ],
+   [
+    136,
+    92,
+    58
+   ]
+  ],
+  [
+   [
+    150,
+    100,
+    56
+   ],
+   [
+    110,
+    70,
+    38
+   ],
+   [
+    196,
+    146,
+    92
+   ]
+  ],
+  [
+   [
+    230,
+    196,
+    100
+   ],
+   [
+    190,
+    150,
+    64
+   ],
+   [
+    255,
+    236,
+    160
+   ]
+  ],
+  [
+   [
+    196,
+    84,
+    40
+   ],
+   [
+    150,
+    56,
+    26
+   ],
+   [
+    236,
+    130,
+    80
+   ]
+  ],
+  [
+   [
+    170,
+    170,
+    176
+   ],
+   [
+    126,
+    126,
+    136
+   ],
+   [
+    220,
+    220,
+    226
+   ]
+  ],
+  [
+   [
+    240,
+    100,
+    170
+   ],
+   [
+    190,
+    60,
+    130
+   ],
+   [
+    255,
+    170,
+    210
+   ]
+  ],
+  [
+   [
+    80,
+    200,
+    110
+   ],
+   [
+    40,
+    150,
+    76
+   ],
+   [
+    150,
+    240,
+    170
+   ]
+  ],
+  [
+   [
+    70,
+    140,
+    240
+   ],
+   [
+    40,
+    96,
+    200
+   ],
+   [
+    140,
+    190,
+    255
+   ]
+  ],
+  [
+   [
+    250,
+    250,
+    250
+   ],
+   [
+    196,
+    196,
+    210
+   ],
+   [
+    255,
+    255,
+    255
+   ]
+  ],
+  [
+   [
+    250,
+    210,
+    40
+   ],
+   [
+    210,
+    160,
+    20
+   ],
+   [
+    255,
+    240,
+    130
+   ]
+  ],
+  [
+   [
+    160,
+    80,
+    220
+   ],
+   [
+    120,
+    50,
+    180
+   ],
+   [
+    200,
+    140,
+    250
+   ]
+  ]
+ ],
+ "hair_natural_count": 6,
+ "hair_natural_weights": [
+  4,
+  4,
+  3,
+  2.5,
+  1.2,
+  0.6
+ ],
+ "irises": [
+  [
+   70,
+   130,
+   220
+  ],
+  [
+   60,
+   150,
+   90
+  ],
+  [
+   120,
+   76,
+   40
+  ],
+  [
+   110,
+   120,
+   130
+  ],
+  [
+   150,
+   120,
+   60
+  ],
+  [
+   40,
+   90,
+   160
+  ],
+  [
+   220,
+   40,
+   40
+  ],
+  [
+   240,
+   200,
+   30
+  ],
+  [
+   170,
+   60,
+   220
+  ],
+  [
+   40,
+   220,
+   200
+  ]
+ ],
+ "iris_natural_count": 6,
+ "teams": [
+  [
+   [
+    210,
+    40,
+    50
+   ],
+   [
+    160,
+    24,
+    40
+   ],
+   [
+    255,
+    255,
+    255
+   ]
+  ],
+  [
+   [
+    40,
+    80,
+    200
+   ],
+   [
+    26,
+    54,
+    150
+   ],
+   [
+    255,
+    255,
+    255
+   ]
+  ],
+  [
+   [
+    40,
+    160,
+    90
+   ],
+   [
+    26,
+    116,
+    66
+   ],
+   [
+    250,
+    220,
+    70
+   ]
+  ],
+  [
+   [
+    44,
+    44,
+    56
+   ],
+   [
+    24,
+    24,
+    34
+   ],
+   [
+    250,
+    170,
+    40
+   ]
+  ],
+  [
+   [
+    236,
+    236,
+    244
+   ],
+   [
+    190,
+    190,
+    210
+   ],
+   [
+    210,
+    40,
+    50
+   ]
+  ],
+  [
+   [
+    130,
+    60,
+    190
+   ],
+   [
+    96,
+    40,
+    150
+   ],
+   [
+    250,
+    220,
+    70
+   ]
+  ],
+  [
+   [
+    246,
+    140,
+    30
+   ],
+   [
+    200,
+    96,
+    20
+   ],
+   [
+    30,
+    30,
+    40
+   ]
+  ],
+  [
+   [
+    60,
+    180,
+    220
+   ],
+   [
+    36,
+    130,
+    176
+   ],
+   [
+    255,
+    255,
+    255
+   ]
+  ],
+  [
+   [
+    130,
+    20,
+    40
+   ],
+   [
+    96,
+    12,
+    30
+   ],
+   [
+    250,
+    220,
+    70
+   ]
+  ],
+  [
+   [
+    40,
+    150,
+    140
+   ],
+   [
+    26,
+    106,
+    104
+   ],
+   [
+    255,
+    255,
+    255
+   ]
+  ]
+ ],
+ "jaws": {
+  "round": {
+   "pts": [
+    [
+     0,
+     1
+    ],
+    [
+     0.5,
+     0.95
+    ],
+    [
+     0.8,
+     0.78
+    ],
+    [
+     1,
+     0.45
+    ]
+   ],
+   "chin_dy": -2,
+   "weight": 5
+  },
+  "square": {
+   "pts": [
+    [
+     0,
+     1
+    ],
+    [
+     0.75,
+     0.98
+    ],
+    [
+     0.92,
+     0.88
+    ],
+    [
+     1,
+     0.72
+    ]
+   ],
+   "chin_dy": 0,
+   "weight": 5
+  },
+  "vshape": {
+   "pts": [
+    [
+     0,
+     1
+    ],
+    [
+     0.15,
+     0.95
+    ],
+    [
+     1,
+     0.12
+    ]
+   ],
+   "chin_dy": 2,
+   "weight": 4
+  },
+  "horse": {
+   "pts": [
+    [
+     0,
+     0.97
+    ],
+    [
+     0.6,
+     0.85
+    ],
+    [
+     1,
+     0.38
+    ]
+   ],
+   "chin_dy": 4,
+   "weight": 3
+  },
+  "brute": {
+   "pts": [
+    [
+     0,
+     1
+    ],
+    [
+     0.85,
+     1
+    ],
+    [
+     1,
+     0.85
+    ]
+   ],
+   "chin_dy": -1,
+   "weight": 3
+  },
+  "heart": {
+   "pts": [
+    [
+     0,
+     1
+    ],
+    [
+     0.3,
+     0.82
+    ],
+    [
+     1,
+     0.12
+    ]
+   ],
+   "chin_dy": 1,
+   "weight": 3
+  },
+  "strongchin": {
+   "pts": [
+    [
+     0,
+     1
+    ],
+    [
+     0.6,
+     0.85
+    ],
+    [
+     1,
+     0.62
+    ]
+   ],
+   "chin_dy": 3,
+   "weight": 3
+  },
+  "weak": {
+   "pts": [
+    [
+     0,
+     1
+    ],
+    [
+     0.5,
+     0.8
+    ],
+    [
+     1,
+     0.42
+    ]
+   ],
+   "chin_dy": -4,
+   "weight": 3
+  },
+  "broad": {
+   "pts": [
+    [
+     0,
+     1
+    ],
+    [
+     0.6,
+     1
+    ],
+    [
+     0.85,
+     0.85
+    ],
+    [
+     1,
+     0.6
+    ]
+   ],
+   "chin_dy": -2,
+   "weight": 3
+  },
+  "lantern": {
+   "pts": [
+    [
+     0,
+     0.95
+    ],
+    [
+     0.85,
+     0.92
+    ],
+    [
+     1,
+     0.7
+    ]
+   ],
+   "chin_dy": 3,
+   "weight": 3
+  },
+  "diamond": {
+   "pts": [
+    [
+     0,
+     1
+    ],
+    [
+     0.15,
+     0.98
+    ],
+    [
+     0.6,
+     0.55
+    ],
+    [
+     1,
+     0.3
+    ]
+   ],
+   "chin_dy": 0,
+   "weight": 3
+  },
+  "oval": {
+   "pts": [
+    [
+     0,
+     1
+    ],
+    [
+     0.4,
+     0.92
+    ],
+    [
+     0.7,
+     0.72
+    ],
+    [
+     0.9,
+     0.45
+    ],
+    [
+     1,
+     0.25
+    ]
+   ],
+   "chin_dy": 0,
+   "weight": 4
+  }
+ },
+ "skulls": {
+  "dome": {
+   "top": 5,
+   "pts": "ellipse",
+   "weight": 6
+  },
+  "highdome": {
+   "top": 2,
+   "pts": "ellipse",
+   "weight": 3
+  },
+  "lowdome": {
+   "top": 8,
+   "pts": "ellipse",
+   "weight": 3
+  },
+  "flattop": {
+   "top": 6,
+   "pts": [
+    [
+     0,
+     0.7
+    ],
+    [
+     0.06,
+     0.9
+    ],
+    [
+     0.2,
+     0.98
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "weight": 3
+  },
+  "box": {
+   "top": 6,
+   "pts": [
+    [
+     0,
+     0.88
+    ],
+    [
+     0.05,
+     0.96
+    ],
+    [
+     0.12,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "weight": 2
+  },
+  "cone": {
+   "top": 3,
+   "pts": [
+    [
+     0,
+     0.15
+    ],
+    [
+     0.45,
+     0.72
+    ],
+    [
+     0.8,
+     0.95
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "weight": 1.5
+  },
+  "bullet": {
+   "top": 2,
+   "pts": [
+    [
+     0,
+     0.3
+    ],
+    [
+     0.2,
+     0.65
+    ],
+    [
+     0.5,
+     0.9
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "weight": 2
+  },
+  "ball": {
+   "top": 3,
+   "pts": [
+    [
+     0,
+     0.35
+    ],
+    [
+     0.12,
+     0.75
+    ],
+    [
+     0.3,
+     0.95
+    ],
+    [
+     0.5,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "weight": 3
+  },
+  "tapered": {
+   "top": 5,
+   "pts": [
+    [
+     0,
+     0.3
+    ],
+    [
+     0.3,
+     0.62
+    ],
+    [
+     0.7,
+     0.85
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "weight": 2
+  },
+  "wideflat": {
+   "top": 7,
+   "pts": [
+    [
+     0,
+     0.8
+    ],
+    [
+     0.1,
+     0.97
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "weight": 2
+  },
+  "hexagon": {
+   "top": 4,
+   "pts": [
+    [
+     0,
+     0.5
+    ],
+    [
+     0.35,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "weight": 1.5
+  },
+  "roundsquare": {
+   "top": 5,
+   "pts": [
+    [
+     0,
+     0.55
+    ],
+    [
+     0.1,
+     0.82
+    ],
+    [
+     0.25,
+     0.95
+    ],
+    [
+     0.45,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "weight": 3
+  }
+ },
+ "definitions": {
+  "plain": 3,
+  "chiseled": 3,
+  "ugly": 2,
+  "soft": 2
+ },
+ "eyes": {
+  "round": {
+   "left": [
+    "..KKKKKKK..",
+    ".KWWHIIIWK.",
+    "KWWIIPPIIWK",
+    "KWWIIPPIIWK",
+    ".LWWIIIIWL.",
+    "..LLLLLLL.."
+   ],
+   "weight": 6,
+   "right": null,
+   "mirror_right": true
+  },
+  "wide": {
+   "left": [
+    "..KKKKKKK..",
+    ".KWWWWWWWK.",
+    "KWWHIIIIWWK",
+    "KWWIIPPIIWK",
+    "KWWIIPPIIWK",
+    ".LWWIIIIWL.",
+    "..LLLLLLL.."
+   ],
+   "weight": 2.5,
+   "right": null,
+   "mirror_right": true
+  },
+  "almond": {
+   "left": [
+    "....KKKKK..",
+    "..KKWHIIKK.",
+    "KKWWIIPPIWK",
+    ".LLWIIPPIL.",
+    "...LLLLLL.."
+   ],
+   "weight": 5,
+   "right": null,
+   "mirror_right": true
+  },
+  "droopy": {
+   "left": [
+    "...KKKKKKK.",
+    ".KKWHIIIWK.",
+    "KWWIIPPIIWK",
+    "KLWIIPPIIL.",
+    ".LLLLLLL..."
+   ],
+   "weight": 3,
+   "right": null,
+   "mirror_right": true
+  },
+  "upturned": {
+   "left": [
+    "KK.........",
+    ".KKKKKKKK..",
+    "..KWHIIIWKK",
+    "..LWIIPPIWK",
+    "...LLLLLL.."
+   ],
+   "weight": 3,
+   "right": null,
+   "mirror_right": true
+  },
+  "hooded": {
+   "left": [
+    "...SSSSSS..",
+    ".KKKKKKKKK.",
+    "KKWWIPPIWWK",
+    ".LWWIIIIWL.",
+    "..LLLLLLL.."
+   ],
+   "weight": 3,
+   "right": null,
+   "mirror_right": true
+  },
+  "deepset": {
+   "left": [
+    "..SSSSSSS..",
+    ".SKKKKKKKS.",
+    "KKWHIIIWWKK",
+    ".KWIIPPIWK.",
+    "..LLLLLL..."
+   ],
+   "weight": 3,
+   "right": null,
+   "mirror_right": true
+  },
+  "monolid": {
+   "left": [
+    "...........",
+    "KKKKKKKKKK.",
+    ".KWIIPPIIWK",
+    "..LLLLLLLL."
+   ],
+   "weight": 3,
+   "right": null,
+   "mirror_right": true
+  },
+  "narrow": {
+   "left": [
+    "KKKKKKKKK..",
+    ".KKKKKKKKKK",
+    ".WWHIPPIWW.",
+    "..LLLLLLL.."
+   ],
+   "weight": 3,
+   "right": null,
+   "mirror_right": true
+  },
+  "angry": {
+   "left": [
+    "KKK........",
+    ".KKKKK.....",
+    "..KKKKKKKKK",
+    ".KWHIIIIWK.",
+    ".KWIIPPIWK.",
+    ".LWIIIIIWL.",
+    "..LLLLLLL.."
+   ],
+   "weight": 4,
+   "right": null,
+   "mirror_right": true
+  },
+  "furious": {
+   "left": [
+    "KK.........",
+    "KKKK.......",
+    ".KKKKKK....",
+    "..KKKKKKKKK",
+    "..WWWPWWWK.",
+    "...LLLLLL.."
+   ],
+   "weight": 2,
+   "right": null,
+   "mirror_right": true
+  },
+  "sleepy": {
+   "left": [
+    ".KKKKKKKKK.",
+    "KKKKKKKKKKK",
+    ".WWIIPPIIW.",
+    ".LWIIIIIWL.",
+    "..LLLLLLL.."
+   ],
+   "weight": 2.5,
+   "right": null,
+   "mirror_right": true
+  },
+  "tired": {
+   "left": [
+    "..KKKKKKK..",
+    ".KWHIIIIWK.",
+    "KWWIIPPIIWK",
+    ".LWIIIIIWL.",
+    "..LLLLLLL..",
+    "..BBBBBB..."
+   ],
+   "weight": 2.5,
+   "right": null,
+   "mirror_right": true
+  },
+  "beady": {
+   "left": [
+    "...KKKKK...",
+    "..KWWWWWK..",
+    ".KWWWPPWWK.",
+    "..KWWWWWK..",
+    "...LLLLL..."
+   ],
+   "weight": 2,
+   "right": null,
+   "mirror_right": true
+  },
+  "tiny": {
+   "left": [
+    "....KKKK...",
+    "...KWPPWK..",
+    "....LLLL..."
+   ],
+   "weight": 1.5,
+   "right": null,
+   "mirror_right": true
+  },
+  "sparkle": {
+   "left": [
+    "..KKKKKKK..",
+    ".KKIIIIIKK.",
+    "KWHHIIIIIWK",
+    "KWHIIPPIIWK",
+    "KWIIIPPIIWK",
+    ".KWIIIIIWK.",
+    "..LLLLLLL.."
+   ],
+   "weight": 1.5,
+   "right": null,
+   "mirror_right": true
+  },
+  "closed": {
+   "left": [
+    "...........",
+    "K.........K",
+    ".KK.....KK.",
+    "...KKKKK..."
+   ],
+   "weight": 0.7,
+   "right": null,
+   "mirror_right": true
+  },
+  "happy": {
+   "left": [
+    "...KKKKK...",
+    ".KK.....KK.",
+    "K.........K",
+    "..........."
+   ],
+   "weight": 0.8,
+   "right": null,
+   "mirror_right": true
+  },
+  "smug": {
+   "left": [
+    "...........",
+    ".KKKKKKKKK.",
+    "KKKKKKKKKKK",
+    ".WWIIPPIW..",
+    "..LLLLLLL.."
+   ],
+   "weight": 2,
+   "right": null,
+   "mirror_right": true
+  },
+  "wink": {
+   "left": [
+    "..KKKKKKK..",
+    ".KWWHIIIWK.",
+    "KWWIIPPIIWK",
+    "KWWIIPPIIWK",
+    ".LWWIIIIWL.",
+    "..LLLLLLL.."
+   ],
+   "weight": 0.5,
+   "right": [
+    "...KKKKK...",
+    ".KK.....KK.",
+    "K.........K",
+    "..........."
+   ],
+   "mirror_right": true
+  },
+  "glance": {
+   "left": [
+    "..KKKKKKK..",
+    ".KWHIIIWWK.",
+    "KIIPPIIWWWK",
+    "KIIPPIIWWWK",
+    ".LIIIIWWWL.",
+    "..LLLLLLL.."
+   ],
+   "weight": 1.2,
+   "right": [
+    "..KKKKKKK..",
+    ".KWHIIIWWK.",
+    "KIIPPIIWWWK",
+    "KIIPPIIWWWK",
+    ".LIIIIWWWL.",
+    "..LLLLLLL.."
+   ],
+   "mirror_right": false
+  },
+  "bloodshot": {
+   "left": [
+    "..KKKKKKK..",
+    ".KWRHIIIWK.",
+    "KWRIIPPIIRK",
+    "KRWIIPPIIWK",
+    ".LWRIIIIWL.",
+    "..LLLLLLL.."
+   ],
+   "weight": 1,
+   "right": null,
+   "mirror_right": true
+  },
+  "stare": {
+   "left": [
+    "..KKKKKKK..",
+    ".KWWWWWWWK.",
+    "KWWWIPIWWWK",
+    ".KWWWWWWWK.",
+    "..LLLLLLL.."
+   ],
+   "weight": 1.2,
+   "right": null,
+   "mirror_right": true
+  },
+  "mismatched": {
+   "left": [
+    "..KKKKKKK..",
+    ".KWWWWWWWK.",
+    "KWWHIIIIWWK",
+    "KWWIIPPIIWK",
+    "KWWIIPPIIWK",
+    ".LWWIIIIWL.",
+    "..LLLLLLL.."
+   ],
+   "weight": 0.6,
+   "right": [
+    "...........",
+    "...KKKKK...",
+    "..KWPPWK...",
+    "...LLLL...."
+   ],
+   "mirror_right": true
+  },
+  "crossed": {
+   "left": [
+    "..KKKKKKK..",
+    ".KWWWHIIIK.",
+    "KWWWWIIPPIK",
+    "KWWWWIIPPIK",
+    ".LWWWWIIIL.",
+    "..LLLLLLL.."
+   ],
+   "weight": 0.6,
+   "right": null,
+   "mirror_right": true
+  },
+  "glare": {
+   "left": [
+    "KK.........",
+    ".KKKKKKKK..",
+    "..KKKKKKKKK",
+    ".KWWWIPIWWK",
+    ".KWWWWWWWK.",
+    "..LLLLLLL.."
+   ],
+   "weight": 2,
+   "right": null,
+   "mirror_right": true
+  },
+  "lashes": {
+   "left": [
+    "K..........",
+    ".KKKKKKKKK.",
+    "KKKKKKKKKKK",
+    ".KWHIIIIWK.",
+    ".KWIIPPIWK.",
+    "..LLLLLLL.."
+   ],
+   "weight": 1.5,
+   "right": null,
+   "mirror_right": true
+  },
+  "cheeky": {
+   "left": [
+    "...........",
+    "..KKKKKKK..",
+    ".KKWIIPIKK.",
+    "..KKLLLKK.."
+   ],
+   "weight": 1.5,
+   "right": null,
+   "mirror_right": true
+  },
+  "scared": {
+   "left": [
+    "..KKKKKKK..",
+    ".KWWWWWWWK.",
+    "KWWWWPWWWWK",
+    ".KWWWWWWWK.",
+    "..KKKKKKK.."
+   ],
+   "weight": 1,
+   "right": null,
+   "mirror_right": true
+  },
+  "knockedout": {
+   "left": [
+    "..K.....K..",
+    "...K...K...",
+    "....K.K....",
+    ".....K.....",
+    "....K.K....",
+    "...K...K...",
+    "..K.....K.."
+   ],
+   "weight": 0.2,
+   "right": null,
+   "mirror_right": true
+  },
+  "swollen": {
+   "left": [
+    "..KKKKKKK..",
+    ".KWWHIIIWK.",
+    "KWWIIPPIIWK",
+    "KWWIIPPIIWK",
+    ".LWWIIIIWL.",
+    "..LLLLLLL.."
+   ],
+   "weight": 0.6,
+   "right": [
+    "...VVVVV...",
+    ".VKKKKKKKV.",
+    "VKKKKKKKKKV",
+    "V.WWIPPIW.V",
+    ".VLLLLLLLV.",
+    "..VVVVVV..."
+   ],
+   "mirror_right": true
+  },
+  "crowsfeet": {
+   "left": [
+    "..KKKKKKK..",
+    "SKWHIIIIWK.",
+    ".KWIIPPIIWK",
+    "SLWIIIIIWL.",
+    "..LLLLLLL.."
+   ],
+   "weight": 2,
+   "right": null,
+   "mirror_right": true
+  }
+ },
+ "brows": {
+  "natural": {
+   "left": [
+    "...KKKKK...",
+    ".KKKKKKKKK."
+   ],
+   "weight": 5,
+   "right": null,
+   "flags": []
+  },
+  "thick": {
+   "left": [
+    ".KKKKKKKK..",
+    "KKKKKKKKKKK"
+   ],
+   "weight": 5,
+   "right": null,
+   "flags": []
+  },
+  "arched": {
+   "left": [
+    "...KKKKK...",
+    ".KKK...KKKK",
+    "K.........."
+   ],
+   "weight": 4,
+   "right": null,
+   "flags": []
+  },
+  "straight": {
+   "left": [
+    "KKKKKKKKKK."
+   ],
+   "weight": 4,
+   "right": null,
+   "flags": []
+  },
+  "angled": {
+   "left": [
+    "KKK........",
+    ".KKKKKK....",
+    "....KKKKKKK"
+   ],
+   "weight": 4,
+   "right": null,
+   "flags": []
+  },
+  "tapered": {
+   "left": [
+    "..KKKKKK...",
+    "KKKKKKKKKK.",
+    ".........KK"
+   ],
+   "weight": 3,
+   "right": null,
+   "flags": []
+  },
+  "bushy": {
+   "left": [
+    ".KKKKKKK...",
+    "KKKKKKKKKK.",
+    "KKKKKKKKKKK",
+    "..D.D.D.D.."
+   ],
+   "weight": 3,
+   "right": null,
+   "flags": []
+  },
+  "thin": {
+   "left": [
+    ".KKKKKKKK.."
+   ],
+   "weight": 3,
+   "right": null,
+   "flags": []
+  },
+  "short": {
+   "left": [
+    "....KKKKK..",
+    "...KKKKKK.."
+   ],
+   "weight": 3,
+   "right": null,
+   "flags": []
+  },
+  "soft": {
+   "left": [
+    "..LLLLLL...",
+    ".LKKKKKKKL."
+   ],
+   "weight": 3,
+   "right": null,
+   "flags": []
+  },
+  "heavy": {
+   "left": [
+    "KKKKKKKKK..",
+    "KKKKKKKKKKK",
+    ".KKKKKKKKKK"
+   ],
+   "weight": 3,
+   "right": null,
+   "flags": []
+  },
+  "concerned": {
+   "left": [
+    "......KKKK.",
+    "...KKKK....",
+    "KKK........"
+   ],
+   "weight": 2,
+   "right": null,
+   "flags": []
+  },
+  "angryv": {
+   "left": [
+    "KK.........",
+    "KKKK.......",
+    ".KKKKK.....",
+    "...KKKKK...",
+    ".....KKKKKK"
+   ],
+   "weight": 1,
+   "right": null,
+   "flags": []
+  },
+  "worried": {
+   "left": [
+    ".........KK",
+    ".......KKKK",
+    ".....KKKKK.",
+    "..KKKKK....",
+    "KKKK......."
+   ],
+   "weight": 0.8,
+   "right": null,
+   "flags": []
+  },
+  "superarch": {
+   "left": [
+    "....KKK....",
+    "..KK...KK..",
+    ".K.......K.",
+    "K.........K"
+   ],
+   "weight": 0.8,
+   "right": null,
+   "flags": []
+  },
+  "dots": {
+   "left": [
+    "...........",
+    "..KK....KK."
+   ],
+   "weight": 0.6,
+   "right": null,
+   "flags": []
+  },
+  "dash": {
+   "left": [
+    "....KKK....",
+    "....KKK...."
+   ],
+   "weight": 0.8,
+   "right": null,
+   "flags": []
+  },
+  "wavy": {
+   "left": [
+    "..KK....KK.",
+    ".K..KKKK..K",
+    "K.........."
+   ],
+   "weight": 0.6,
+   "right": null,
+   "flags": []
+  },
+  "droopy": {
+   "left": [
+    "......KKKKK",
+    "...KKKKKK..",
+    "KKKKK......",
+    "KK........."
+   ],
+   "weight": 0.8,
+   "right": null,
+   "flags": []
+  },
+  "floating": {
+   "left": [
+    "KKKKKKKKK..",
+    "...........",
+    "...........",
+    "..........."
+   ],
+   "weight": 0.6,
+   "right": null,
+   "flags": []
+  },
+  "stubby": {
+   "left": [
+    "....KKK....",
+    "...KKKKK...",
+    "....KKK...."
+   ],
+   "weight": 0.8,
+   "right": null,
+   "flags": []
+  },
+  "sharpie": {
+   "left": [
+    "....KKKKKKK",
+    "..KKKKKKKKK",
+    "KKK........"
+   ],
+   "weight": 0.8,
+   "right": null,
+   "flags": []
+  },
+  "wild": {
+   "left": [
+    "K.K..K.K.K.",
+    ".KKKKKKKKK.",
+    "KKKKKKKKKKK",
+    ".K..K..K..."
+   ],
+   "weight": 0.8,
+   "right": null,
+   "flags": []
+  },
+  "split": {
+   "left": [
+    ".KKK..KKKK.",
+    "KKKK..KKKKK"
+   ],
+   "weight": 0.8,
+   "right": null,
+   "flags": []
+  },
+  "animespike": {
+   "left": [
+    "K..........",
+    ".KK........",
+    "..KKKKKKKKK",
+    "......KKKKK"
+   ],
+   "weight": 0.6,
+   "right": null,
+   "flags": []
+  },
+  "quizzical": {
+   "left": [
+    ".KKKKKKKKK.",
+    "KKKKKKKKKK."
+   ],
+   "weight": 0.8,
+   "right": [
+    "...KKKKK...",
+    ".KK.....KK.",
+    "K..........",
+    "...........",
+    "..........."
+   ],
+   "flags": []
+  },
+  "pencil": {
+   "left": [
+    "..KKKKKKK..",
+    "KK.......KK"
+   ],
+   "weight": 0.6,
+   "right": null,
+   "flags": []
+  },
+  "wedge": {
+   "left": [
+    "........KK.",
+    "......KKKK.",
+    "....KKKKKK.",
+    "..KKKKKKKK."
+   ],
+   "weight": 0.6,
+   "right": null,
+   "flags": []
+  },
+  "unibrow": {
+   "left": [
+    ".KKKKKKKKKK",
+    "KKKKKKKKKKK",
+    ".DDDDDDDDDD"
+   ],
+   "weight": 0.25,
+   "right": null,
+   "flags": [
+    "connect"
+   ]
+  },
+  "caterpillar": {
+   "left": [
+    ".K.KK.KK.K.",
+    ".KKKKKKKKKK",
+    "KKKKKKKKKKK",
+    "KKKKKKKKKKK",
+    "K.KK.KK.KK."
+   ],
+   "weight": 0.25,
+   "right": null,
+   "flags": []
+  },
+  "lightning": {
+   "left": [
+    "K......K...",
+    ".K....K.K..",
+    "..K..K...K.",
+    "...KK.....K"
+   ],
+   "weight": 0.2,
+   "right": null,
+   "flags": []
+  },
+  "megabrow": {
+   "left": [
+    "..XXXXXXX..",
+    ".XXXXXXXXXX",
+    "XXXXXXXXXXX",
+    "XXXXXXXXXXX",
+    ".XXXXXXXXX."
+   ],
+   "weight": 0.2,
+   "right": null,
+   "flags": []
+  }
+ },
+ "noses": {
+  "standard": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    "......S....",
+    "......SS...",
+    "......SS...",
+    ".....HSS...",
+    "..S..HHSS..",
+    "..SDD.DDS..",
+    "...SSSSS..."
+   ],
+   "weight": 6,
+   "mirror": false
+  },
+  "standardleft": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    "......S....",
+    "......SS...",
+    "......SS...",
+    ".....HSS...",
+    "..S..HHSS..",
+    "..SDD.DDS..",
+    "...SSSSS..."
+   ],
+   "weight": 3,
+   "mirror": true
+  },
+  "sided": {
+   "tpl": [
+    "....S.S....",
+    "....S.S....",
+    "....S..S...",
+    "...S...S...",
+    "...S...SS..",
+    "..SS....S..",
+    "..S..D..SS.",
+    "..SSDDDSS.."
+   ],
+   "weight": 4,
+   "mirror": false
+  },
+  "classic": {
+   "tpl": [
+    "....S.S....",
+    "....S.S....",
+    "...S...S...",
+    "...S...S...",
+    "..SS...SS..",
+    "..S..K..S..",
+    "..SSKKKSS.."
+   ],
+   "weight": 3,
+   "mirror": false
+  },
+  "short": {
+   "tpl": [
+    ".....S.....",
+    "......S....",
+    "......SS...",
+    "..S..HSS...",
+    "..SSDDDSS.."
+   ],
+   "weight": 3,
+   "mirror": false
+  },
+  "wide": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    "......S....",
+    "......SS...",
+    ".....HSS...",
+    ".SS..HHSSS.",
+    "SDDS.S.SDDS",
+    ".SSSSSSSSS."
+   ],
+   "weight": 3,
+   "mirror": false
+  },
+  "long": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    "......S....",
+    "......S....",
+    "......S....",
+    "......S....",
+    "......SS...",
+    "...S..SS...",
+    "...SDDDS..."
+   ],
+   "weight": 2.5,
+   "mirror": false
+  },
+  "longleft": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    "......S....",
+    "......S....",
+    "......S....",
+    "......S....",
+    "......SS...",
+    "...S..SS...",
+    "...SDDDS..."
+   ],
+   "weight": 1.5,
+   "mirror": true
+  },
+  "hooked": {
+   "tpl": [
+    "......S....",
+    "......SS...",
+    ".......S...",
+    ".......SS..",
+    "......SSS..",
+    ".....HSSS..",
+    "..S..HSSS..",
+    "..SDD.DSS..",
+    "......SS..."
+   ],
+   "weight": 2,
+   "mirror": false
+  },
+  "bulbous": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    "......S....",
+    ".....SSS...",
+    "....HHSSS..",
+    "...SHHSSSS.",
+    "...SSSSSSS.",
+    "..SDDSSDDS.",
+    "...SSSSSS.."
+   ],
+   "weight": 2.5,
+   "mirror": false
+  },
+  "button": {
+   "tpl": [
+    ".......S...",
+    ".......S...",
+    "....SSSSS..",
+    "...SHSSSSS.",
+    "....SDSDS.."
+   ],
+   "weight": 2,
+   "mirror": false
+  },
+  "boxer": {
+   "tpl": [
+    "......S....",
+    ".....S.....",
+    "......S....",
+    ".....SSS...",
+    "..SSHSSSS..",
+    ".SDDSSSDDS.",
+    "..SSSSSSS.."
+   ],
+   "weight": 2.5,
+   "mirror": false
+  },
+  "snub": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    "......SS...",
+    "....HHSS...",
+    "...SSSSSS..",
+    "...SDSSDS..",
+    "....SSSS..."
+   ],
+   "weight": 2,
+   "mirror": false
+  },
+  "roman": {
+   "tpl": [
+    "......D....",
+    "......D....",
+    "......SD...",
+    "......SD...",
+    "......SD...",
+    "......SSD..",
+    ".....HSSD..",
+    "..S..HSSS..",
+    "..SDDSDDS..",
+    "...SSSS...."
+   ],
+   "weight": 2.5,
+   "mirror": false
+  },
+  "broken": {
+   "tpl": [
+    "......S....",
+    ".......S...",
+    ".......S...",
+    "......S....",
+    "......SS...",
+    ".......SS..",
+    ".....HSSS..",
+    "..SDD.DDS..",
+    "...SSSSS..."
+   ],
+   "weight": 2.5,
+   "mirror": false
+  },
+  "pointy": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    "......S....",
+    "......SS...",
+    "......SS...",
+    ".......SS..",
+    ".....HHSSS.",
+    "...SDDSSS..",
+    "......S...."
+   ],
+   "weight": 2,
+   "mirror": false
+  },
+  "potato": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    ".....SSS...",
+    "....SSSSS..",
+    "...SHHSSSS.",
+    "...SHSSSSS.",
+    "..SSDDSDDSS",
+    "...SSSSSSS."
+   ],
+   "weight": 2,
+   "mirror": false
+  },
+  "nostrils": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    "......S....",
+    "......SS...",
+    ".....HSS...",
+    "..S..HHSS..",
+    ".SKK.S.KKS.",
+    "..SSSSSSS.."
+   ],
+   "weight": 2,
+   "mirror": false
+  },
+  "shadow": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    "......SS...",
+    "......SS...",
+    "......SSS..",
+    "....SSSSS..",
+    "...SSSSS..."
+   ],
+   "weight": 2,
+   "mirror": false
+  },
+  "highlight": {
+   "tpl": [
+    ".....HS....",
+    ".....HS....",
+    ".....HS....",
+    ".....HSS...",
+    ".....HSS...",
+    "..S..HHSS..",
+    "..SDDSDDS..",
+    "...SSSSS..."
+   ],
+   "weight": 2.5,
+   "mirror": false
+  },
+  "tiny": {
+   "tpl": [
+    ".......S...",
+    "....SSSS...",
+    "....SDDS..."
+   ],
+   "weight": 1.2,
+   "mirror": false
+  },
+  "hawk": {
+   "tpl": [
+    ".....S.....",
+    "......S....",
+    "......SS...",
+    ".......SD..",
+    ".......SD..",
+    "......SSD..",
+    ".....HSSSD.",
+    "..S..HSSSD.",
+    "..SDD.DSSD.",
+    ".......DD.."
+   ],
+   "weight": 1.5,
+   "mirror": false
+  },
+  "crookedleft": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    ".....S.....",
+    ".....S.....",
+    "....SS.....",
+    "....SS.....",
+    "...HSSS....",
+    ".SDD.DDS...",
+    "..SSSSS...."
+   ],
+   "weight": 1.5,
+   "mirror": false
+  },
+  "crookedright": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    ".....S.....",
+    ".....S.....",
+    "....SS.....",
+    "....SS.....",
+    "...HSSS....",
+    ".SDD.DDS...",
+    "..SSSSS...."
+   ],
+   "weight": 1.5,
+   "mirror": true
+  },
+  "flatwide": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    ".....SS....",
+    ".....HSS...",
+    ".SSS.HSSSS.",
+    "SDDDSSSDDDS",
+    ".SSSSSSSSS."
+   ],
+   "weight": 2,
+   "mirror": false
+  },
+  "pinched": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    "......S....",
+    "......S....",
+    "......SS...",
+    ".....HSS...",
+    "....SDDS...",
+    ".....SS...."
+   ],
+   "weight": 2,
+   "mirror": false
+  },
+  "droopy": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    "......S....",
+    "......SS...",
+    ".....HSS...",
+    "...S.HSSS..",
+    "...SD.DSS..",
+    ".....SSS..."
+   ],
+   "weight": 2,
+   "mirror": false
+  },
+  "rednose": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    "......S....",
+    ".....RRR...",
+    "....RRRRR..",
+    "...SRRRRRS.",
+    "...SDDRDDS.",
+    "....SSSSS.."
+   ],
+   "weight": 0.6,
+   "mirror": false
+  },
+  "swollen": {
+   "tpl": [
+    "......V....",
+    ".....VVV...",
+    "....VVVVV..",
+    "....VVVVV..",
+    "...VVVVVVV.",
+    "...VVVVVVV.",
+    "..SVDDVDDVS",
+    "...SSSSSSS."
+   ],
+   "weight": 0.4,
+   "mirror": false
+  },
+  "scarred": {
+   "tpl": [
+    "...X..S....",
+    "....X.S....",
+    ".....XS....",
+    "......XS...",
+    "......SX...",
+    ".....HSS...",
+    "..S..HHSS..",
+    "..SDD.DDS..",
+    "...SSSSS..."
+   ],
+   "weight": 0.8,
+   "mirror": false
+  },
+  "taped": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    "..WWWWWWW..",
+    "..WWWWWWW..",
+    "......SS...",
+    ".....HSS...",
+    "..S..HHSS..",
+    "..SDD.DDS..",
+    "...SSSSS..."
+   ],
+   "weight": 0.5,
+   "mirror": false
+  },
+  "ring": {
+   "tpl": [
+    "......S....",
+    "......S....",
+    "......S....",
+    "......SS...",
+    "......SS...",
+    ".....HSS...",
+    "..S..HHSS..",
+    "..SDD.DDS..",
+    "...SSGSS...",
+    ".....G....."
+   ],
+   "weight": 0.4,
+   "mirror": false
+  }
+ },
+ "mouths": {
+  "closed": {
+   "tpl": [
+    "....UUUUU....",
+    "...MMMMMMM...",
+    "....PPPPP...."
+   ],
+   "weight": 5
+  },
+  "smile": {
+   "tpl": [
+    "..M.UUUUU.M..",
+    "...MMMMMMM...",
+    "....PPPPP...."
+   ],
+   "weight": 5
+  },
+  "bigsmile": {
+   "tpl": [
+    "..UUUUUUUUU..",
+    ".MWWgWWWgWWM.",
+    "..MRRRRRRRM..",
+    "...PPPPPPP..."
+   ],
+   "weight": 3
+  },
+  "smirk": {
+   "tpl": [
+    "....UUUU.M...",
+    "...MMMMMM....",
+    "....PPPP....."
+   ],
+   "weight": 4
+  },
+  "frown": {
+   "tpl": [
+    "....UUUUU....",
+    "...MMMMMMM...",
+    "..M.PPPPP.M.."
+   ],
+   "weight": 2.5
+  },
+  "flat": {
+   "tpl": [
+    "...UUUUUUU...",
+    "..MMMMMMMMM..",
+    "...PPPPPPP..."
+   ],
+   "weight": 3
+  },
+  "thin": {
+   "tpl": [
+    "..MMMMMMMMM..",
+    "....PPPPP...."
+   ],
+   "weight": 2.5
+  },
+  "full": {
+   "tpl": [
+    "...UUUUUUU...",
+    "..UMMMMMMMU..",
+    "...PPPPPPP...",
+    "....PPPPP...."
+   ],
+   "weight": 2.5
+  },
+  "grin": {
+   "tpl": [
+    "..UUUUUUUUU..",
+    ".MWWgWWWgWWM.",
+    ".MWWgWWWgWWM.",
+    "..MPPPPPPPM..",
+    "...PPPPPPP..."
+   ],
+   "weight": 3
+  },
+  "toothy": {
+   "tpl": [
+    "..UUUUUUUUU..",
+    ".MWWWgWgWWWM.",
+    "..MRRRRRRRM..",
+    "...PPPPPPP..."
+   ],
+   "weight": 3
+  },
+  "ooh": {
+   "tpl": [
+    ".....UUU.....",
+    "....MRRRM....",
+    ".....PPP....."
+   ],
+   "weight": 1.5
+  },
+  "pout": {
+   "tpl": [
+    "....UUUUU....",
+    "....MMMMM....",
+    "...PPPPPPP...",
+    "....PPPPP...."
+   ],
+   "weight": 2
+  },
+  "gaptooth": {
+   "tpl": [
+    "..UUUUUUUUU..",
+    ".MWWgXXXgWWM.",
+    ".MWWgWWWgWWM.",
+    "..MPPPPPPPM..",
+    "...PPPPPPP..."
+   ],
+   "weight": 2
+  },
+  "missing": {
+   "tpl": [
+    "..UUUUUUUUU..",
+    ".MXWgWXXgXWM.",
+    ".MWXgWWXgWWM.",
+    "..MPPPPPPPM..",
+    "...PPPPPPP..."
+   ],
+   "weight": 1.2
+  },
+  "goldtooth": {
+   "tpl": [
+    "..UUUUUUUUU..",
+    ".MWWgGGWgWWM.",
+    ".MWWgGGWgWWM.",
+    "..MPPPPPPPM..",
+    "...PPPPPPP..."
+   ],
+   "weight": 0.8
+  },
+  "shout": {
+   "tpl": [
+    "...UUUUUUU...",
+    "..MWWWWWWWM..",
+    "..MRRRRRRRM..",
+    "..MRRTTTRRM..",
+    "...PPPPPPP..."
+   ],
+   "weight": 1.5
+  },
+  "snarl": {
+   "tpl": [
+    ".UUUUUUUUUUU.",
+    ".MWgWgWgWgWM.",
+    "..PPPPPPPPP.."
+   ],
+   "weight": 1.2
+  },
+  "grimace": {
+   "tpl": [
+    ".UUUUUUUUUUU.",
+    ".MWgWWgWWgWM.",
+    ".MWgWWgWWgWM.",
+    "..PPPPPPPPP.."
+   ],
+   "weight": 1.2
+  },
+  "tongueout": {
+   "tpl": [
+    "...UUUUUUU...",
+    "...MMMMMMM...",
+    "....MTTTM....",
+    ".....TTT....."
+   ],
+   "weight": 0.8
+  },
+  "whistle": {
+   "tpl": [
+    ".......UU....",
+    "......MRRM...",
+    ".......PP...."
+   ],
+   "weight": 0.8
+  },
+  "laugh": {
+   "tpl": [
+    "..UUUUUUUUU..",
+    ".MWWWgWgWWWM.",
+    ".MRRRRRRRRRM.",
+    ".MRRRTTTRRRM.",
+    "..MRRTTTRRM..",
+    "...PPPPPPP..."
+   ],
+   "weight": 1.2
+  },
+  "bucktooth": {
+   "tpl": [
+    "...UUUUUUU...",
+    "...MMWWWMM...",
+    ".....WgW.....",
+    "....PPPPP...."
+   ],
+   "weight": 0.8
+  },
+  "mouthguard": {
+   "tpl": [
+    "..UUUUUUUUU..",
+    ".MBBBBBBBBBM.",
+    "..PPPPPPPPP..",
+    "....BB.......",
+    "....BB......."
+   ],
+   "weight": 1
+  },
+  "fatlip": {
+   "tpl": [
+    "....UUUUU....",
+    "...MMMMMMM...",
+    "...VVVVVVV...",
+    "....VVVVV...."
+   ],
+   "weight": 0.7
+  },
+  "nervous": {
+   "tpl": [
+    "..MM..MM..MM.",
+    "....MM..MM...",
+    "....PPPPP...."
+   ],
+   "weight": 0.5
+  },
+  "catmouth": {
+   "tpl": [
+    "..M...M...M..",
+    "...M.M.M.M...",
+    "....M...M...."
+   ],
+   "weight": 0.3
+  },
+  "fangs": {
+   "tpl": [
+    "..UUUUUUUUU..",
+    "..MMMMMMMMM..",
+    "...W.....W...",
+    "...W.....W..."
+   ],
+   "weight": 0.3
+  },
+  "cheshire": {
+   "tpl": [
+    "M...........M",
+    ".MUUUUUUUUUM.",
+    ".MWgWgWgWgWM.",
+    "..PPPPPPPPP.."
+   ],
+   "weight": 0.4
+  },
+  "shocked": {
+   "tpl": [
+    ".....UUU.....",
+    "....MRRRM....",
+    "...MRRRRRM...",
+    "...MRRTRRM...",
+    "....MRRRM....",
+    ".....PPP....."
+   ],
+   "weight": 0.4
+  },
+  "kissy": {
+   "tpl": [
+    ".....UU......",
+    "....UMMU.....",
+    "....PMMP.....",
+    ".....PP......"
+   ],
+   "weight": 0.3
+  },
+  "drool": {
+   "tpl": [
+    "..M.UUUUU.M..",
+    "...MMMMMMM...",
+    "....PPPPP....",
+    ".......D.....",
+    ".......D....."
+   ],
+   "weight": 0.3
+  },
+  "gummy": {
+   "tpl": [
+    "..UUUUUUUUU..",
+    ".MQQQQQQQQQM.",
+    "..MRRRRRRRM..",
+    "...PPPPPPP..."
+   ],
+   "weight": 0.4
+  }
+ },
+ "mouths_outlined": {
+  "line": {
+   "tpl": [
+    "....KKKKK....",
+    ".....PPP....."
+   ],
+   "weight": 4
+  },
+  "smile": {
+   "tpl": [
+    "...K.....K...",
+    "....KKKKK....",
+    ".....PPP....."
+   ],
+   "weight": 5
+  },
+  "bigsmile": {
+   "tpl": [
+    "..K.......K..",
+    "...KKKKKKK...",
+    "....PPPPP...."
+   ],
+   "weight": 3
+  },
+  "smirk": {
+   "tpl": [
+    ".........K...",
+    "...KKKKKK....",
+    ".....PPP....."
+   ],
+   "weight": 4
+  },
+  "frown": {
+   "tpl": [
+    ".....KKK.....",
+    "...KK...KK...",
+    "..K.......K.."
+   ],
+   "weight": 2.5
+  },
+  "wide": {
+   "tpl": [
+    "..KKKKKKKKK..",
+    "....PPPPP...."
+   ],
+   "weight": 2.5
+  },
+  "small": {
+   "tpl": [
+    ".....KKK.....",
+    "......P......"
+   ],
+   "weight": 2.5
+  },
+  "pout": {
+   "tpl": [
+    "....KKKKK....",
+    "....PPPPP....",
+    ".....PPP....."
+   ],
+   "weight": 2
+  },
+  "grin": {
+   "tpl": [
+    "..KKKKKKKKK..",
+    ".KWWKWWWKWWK.",
+    ".KWWKWWWKWWK.",
+    "..KRRRRRRRK..",
+    "...KKKKKKK..."
+   ],
+   "weight": 3
+  },
+  "toothy": {
+   "tpl": [
+    "..KKKKKKKKK..",
+    "..KWWWWWWWK..",
+    "...KRRRRRK...",
+    "....KKKKK...."
+   ],
+   "weight": 3
+  },
+  "ooh": {
+   "tpl": [
+    ".....KKK.....",
+    "....KRRRK....",
+    ".....KKK....."
+   ],
+   "weight": 1.5
+  },
+  "lips": {
+   "tpl": [
+    "....PPPPP....",
+    "...KKKKKKK...",
+    "....PPPPP...."
+   ],
+   "weight": 2.5
+  },
+  "gaptooth": {
+   "tpl": [
+    "..KKKKKKKKK..",
+    ".KWWKXXXKWWK.",
+    ".KWWKWWWKWWK.",
+    "..KRRRRRRRK..",
+    "...KKKKKKK..."
+   ],
+   "weight": 2
+  },
+  "missing": {
+   "tpl": [
+    "..KKKKKKKKK..",
+    ".KXWKWXXKXWK.",
+    ".KWXKWWXKWWK.",
+    "..KRRRRRRRK..",
+    "...KKKKKKK..."
+   ],
+   "weight": 1.2
+  },
+  "goldtooth": {
+   "tpl": [
+    "..KKKKKKKKK..",
+    ".KWWKGGWKWWK.",
+    ".KWWKGGWKWWK.",
+    "..KRRRRRRRK..",
+    "...KKKKKKK..."
+   ],
+   "weight": 0.8
+  },
+  "shout": {
+   "tpl": [
+    "...KKKKKKK...",
+    "..KWWWWWWWK..",
+    "..KRRRRRRRK..",
+    "..KRRTTTRRK..",
+    "...KKKKKKK..."
+   ],
+   "weight": 1.5
+  },
+  "snarl": {
+   "tpl": [
+    ".KKKKKKKKKKK.",
+    ".KWKWKWKWKWK.",
+    "..KKKKKKKKK.."
+   ],
+   "weight": 1.2
+  },
+  "grimace": {
+   "tpl": [
+    ".KKKKKKKKKKK.",
+    ".KWKWWKWWKWK.",
+    ".KWKWWKWWKWK.",
+    ".KKKKKKKKKKK."
+   ],
+   "weight": 1.2
+  },
+  "tongueout": {
+   "tpl": [
+    "...KKKKKKK...",
+    "....KTTTK....",
+    ".....KTK....."
+   ],
+   "weight": 0.8
+  },
+  "whistle": {
+   "tpl": [
+    ".......KK....",
+    "......KRRK...",
+    ".......KK...."
+   ],
+   "weight": 0.8
+  },
+  "laugh": {
+   "tpl": [
+    "..KKKKKKKKK..",
+    ".KWWWWWWWWWK.",
+    ".KRRRRRRRRRK.",
+    ".KRRRTTTRRRK.",
+    "..KRRTTTRRK..",
+    "...KKKKKKK..."
+   ],
+   "weight": 1.2
+  },
+  "bucktooth": {
+   "tpl": [
+    "...KKKKKKK...",
+    ".....WKW.....",
+    ".....WKW....."
+   ],
+   "weight": 0.8
+  },
+  "mouthguard": {
+   "tpl": [
+    "..KKKKKKKKK..",
+    ".KBBBBBBBBBK.",
+    "..KKKKKKKKK..",
+    "....BB.......",
+    "....BB......."
+   ],
+   "weight": 1
+  },
+  "fatlip": {
+   "tpl": [
+    "....KKKKK....",
+    "...VVVVVVV...",
+    "....VVVVV...."
+   ],
+   "weight": 0.7
+  },
+  "nervous": {
+   "tpl": [
+    "..KK..KK..KK.",
+    "....KK..KK..."
+   ],
+   "weight": 0.5
+  },
+  "catmouth": {
+   "tpl": [
+    "..K...K...K..",
+    "...K.K.K.K...",
+    "....K...K...."
+   ],
+   "weight": 0.3
+  },
+  "fangs": {
+   "tpl": [
+    "..KKKKKKKKK..",
+    "...W.....W...",
+    "...W.....W..."
+   ],
+   "weight": 0.3
+  },
+  "cheshire": {
+   "tpl": [
+    "K...........K",
+    ".KKKKKKKKKKK.",
+    ".KWKWKWKWKWK.",
+    "..KKKKKKKKK.."
+   ],
+   "weight": 0.4
+  },
+  "shocked": {
+   "tpl": [
+    ".....KKK.....",
+    "....KRRRK....",
+    "...KRRRRRK...",
+    "...KRRTRRK...",
+    "....KRRRK....",
+    ".....KKK....."
+   ],
+   "weight": 0.4
+  },
+  "kissy": {
+   "tpl": [
+    ".....PP......",
+    "....PKKP.....",
+    ".....PP......"
+   ],
+   "weight": 0.3
+  },
+  "drool": {
+   "tpl": [
+    "...K.....K...",
+    "....KKKKK....",
+    ".......D.....",
+    ".......D....."
+   ],
+   "weight": 0.3
+  },
+  "gummy": {
+   "tpl": [
+    "..KKKKKKKKK..",
+    ".KRRRRRRRRRK.",
+    "..KRRRRRRRK..",
+    "...KKKKKKK..."
+   ],
+   "weight": 0.4
+  }
+ },
+ "hairstyles": {
+  "crewcut": {
+   "spec": {
+    "pad": 1.2,
+    "fringe": "short",
+    "texture": "strands"
+   },
+   "weight": 6,
+   "tags": []
+  },
+  "buzz": {
+   "spec": {
+    "pad": 0.6,
+    "texture": "buzz",
+    "fringe": "short"
+   },
+   "weight": 5,
+   "tags": []
+  },
+  "induction": {
+   "spec": {
+    "pad": 0.4,
+    "texture": "buzz",
+    "hl": 6
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "butch": {
+   "spec": {
+    "pad": 0.8,
+    "texture": "buzz",
+    "fringe": "short",
+    "flat": 1
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "ivyleague": {
+   "spec": {
+    "pad": 1.4,
+    "fringe": "side",
+    "texture": "strands"
+   },
+   "weight": 3,
+   "tags": []
+  },
+  "sidepart": {
+   "spec": {
+    "pad": 1.4,
+    "fringe": "slick",
+    "texture": "strands",
+    "extra": [
+     "shavedline"
+    ]
+   },
+   "weight": 4,
+   "tags": []
+  },
+  "combover": {
+   "spec": {
+    "pad": 1.6,
+    "fringe": "side",
+    "texture": "strands",
+    "sides": "fade",
+    "topw": 0.75
+   },
+   "weight": 3,
+   "tags": []
+  },
+  "slickback": {
+   "spec": {
+    "pad": 1.2,
+    "fringe": "slick",
+    "texture": "strands"
+   },
+   "weight": 4,
+   "tags": []
+  },
+  "caesar": {
+   "spec": {
+    "pad": 1.0,
+    "fringe": "bowl",
+    "hl": 12,
+    "texture": "buzz"
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "frenchcrop": {
+   "spec": {
+    "pad": 1.3,
+    "fringe": "choppy",
+    "sides": "fade",
+    "topw": 0.8,
+    "texture": "strands"
+   },
+   "weight": 3,
+   "tags": []
+  },
+  "texturedcrop": {
+   "spec": {
+    "pad": 1.8,
+    "fringe": "choppy",
+    "texture": "spiky"
+   },
+   "weight": 3,
+   "tags": []
+  },
+  "quiff": {
+   "spec": {
+    "pad": 1.6,
+    "lift": 5,
+    "fringe": "slick",
+    "texture": "strands"
+   },
+   "weight": 3,
+   "tags": []
+  },
+  "pompadour": {
+   "spec": {
+    "pad": 1.6,
+    "lift": 8,
+    "fringe": "slick",
+    "texture": "strands",
+    "sides": "fade",
+    "topw": 0.8
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "flattop": {
+   "spec": {
+    "pad": 0.8,
+    "flat": 5,
+    "texture": "buzz",
+    "fringe": "short"
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "highandtight": {
+   "spec": {
+    "pad": 0.8,
+    "sides": "shaved",
+    "topw": 0.55,
+    "texture": "buzz",
+    "fringe": "short"
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "regulation": {
+   "spec": {
+    "pad": 1.1,
+    "fringe": "side",
+    "sides": "fade",
+    "topw": 0.85,
+    "texture": "strands"
+   },
+   "weight": 3,
+   "tags": []
+  },
+  "skinfade": {
+   "spec": {
+    "pad": 1.5,
+    "sides": "fade",
+    "topw": 0.7,
+    "fringe": "choppy",
+    "texture": "spiky"
+   },
+   "weight": 3,
+   "tags": []
+  },
+  "undercut": {
+   "spec": {
+    "pad": 1.8,
+    "sides": "shaved",
+    "topw": 0.75,
+    "fringe": "side",
+    "texture": "strands"
+   },
+   "weight": 3,
+   "tags": []
+  },
+  "undercutslick": {
+   "spec": {
+    "pad": 1.6,
+    "sides": "shaved",
+    "topw": 0.75,
+    "fringe": "slick",
+    "texture": "strands",
+    "lift": 3
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "fauxhawk": {
+   "spec": {
+    "pad": 1.5,
+    "sides": "fade",
+    "topw": 0.45,
+    "lift": 4,
+    "fringe": "short",
+    "texture": "spiky",
+    "spikes": [
+     3,
+     3,
+     2.2,
+     250,
+     290
+    ]
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "mohawk": {
+   "spec": {
+    "sides": "mohawk",
+    "topw": 0.2,
+    "lift": 8,
+    "texture": "spiky"
+   },
+   "weight": 1.2,
+   "tags": [
+    "wild"
+   ]
+  },
+  "tallmohawk": {
+   "spec": {
+    "sides": "mohawk",
+    "topw": 0.2,
+    "lift": 8,
+    "spikes": [
+     5,
+     6,
+     2.0,
+     250,
+     290
+    ],
+    "texture": "spiky"
+   },
+   "weight": 0.6,
+   "tags": [
+    "wild"
+   ]
+  },
+  "libertyspikes": {
+   "spec": {
+    "sides": "shaved",
+    "topw": 0.35,
+    "spikes": [
+     5,
+     8,
+     1.6,
+     235,
+     305
+    ],
+    "texture": "smooth"
+   },
+   "weight": 0.4,
+   "tags": [
+    "wild"
+   ]
+  },
+  "disconnected": {
+   "spec": {
+    "pad": 2.4,
+    "sides": "shaved",
+    "topw": 0.75,
+    "fringe": "emo",
+    "texture": "strands"
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "shavedsides": {
+   "spec": {
+    "pad": 2.2,
+    "sides": "shaved",
+    "topw": 0.7,
+    "back": "flow",
+    "fringe": "slick",
+    "texture": "strands"
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "burstfade": {
+   "spec": {
+    "pad": 1.4,
+    "sides": "fade",
+    "topw": 0.6,
+    "fringe": "short",
+    "texture": "curly",
+    "curls": 2.2
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "hightopfade": {
+   "spec": {
+    "hightop": 8,
+    "sides": "fade",
+    "topw": 0.7,
+    "texture": "curly"
+   },
+   "weight": 1.2,
+   "tags": []
+  },
+  "fadedcurls": {
+   "spec": {
+    "pad": 2.0,
+    "sides": "fade",
+    "topw": 0.75,
+    "curls": 2.6,
+    "texture": "curly",
+    "fringe": "choppy"
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "flow": {
+   "spec": {
+    "pad": 2.2,
+    "fringe": "slick",
+    "back": "flow",
+    "texture": "strands"
+   },
+   "weight": 6,
+   "tags": []
+  },
+  "salad": {
+   "spec": {
+    "pad": 2.6,
+    "fringe": "slick",
+    "back": "flow",
+    "texture": "wavy",
+    "extra": [
+     "flick"
+    ]
+   },
+   "weight": 4,
+   "tags": []
+  },
+  "lettuce": {
+   "spec": {
+    "pad": 3.0,
+    "fringe": "middle",
+    "back": "shoulder",
+    "texture": "wavy",
+    "extra": [
+     "flick"
+    ]
+   },
+   "weight": 3,
+   "tags": []
+  },
+  "middleflow": {
+   "spec": {
+    "pad": 2.2,
+    "fringe": "middle",
+    "back": "flow",
+    "texture": "strands"
+   },
+   "weight": 4,
+   "tags": []
+  },
+  "sideflow": {
+   "spec": {
+    "pad": 2.2,
+    "fringe": "side",
+    "back": "flow",
+    "texture": "strands"
+   },
+   "weight": 3,
+   "tags": []
+  },
+  "wetflow": {
+   "spec": {
+    "pad": 1.4,
+    "fringe": "slick",
+    "back": "flow",
+    "texture": "strands"
+   },
+   "weight": 3,
+   "tags": []
+  },
+  "curlyflow": {
+   "spec": {
+    "pad": 2.6,
+    "curls": 2.4,
+    "fringe": "choppy",
+    "back": "curlymullet",
+    "texture": "curly"
+   },
+   "weight": 2.5,
+   "tags": []
+  },
+  "wavyflow": {
+   "spec": {
+    "pad": 2.4,
+    "fringe": "curtain",
+    "back": "wavy",
+    "texture": "wavy"
+   },
+   "weight": 3,
+   "tags": []
+  },
+  "shoulderflow": {
+   "spec": {
+    "pad": 2.2,
+    "fringe": "middle",
+    "back": "shoulder",
+    "texture": "strands"
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "euroflow": {
+   "spec": {
+    "pad": 1.8,
+    "fringe": "curtain",
+    "back": "long",
+    "texture": "strands"
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "playoffflow": {
+   "spec": {
+    "pad": 2.8,
+    "fringe": "choppy",
+    "back": "shoulder",
+    "texture": "wavy",
+    "extra": [
+     "flick"
+    ]
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "helmethair": {
+   "spec": {
+    "pad": 1.0,
+    "flat": 1,
+    "fringe": "slick",
+    "back": "flow",
+    "texture": "strands"
+   },
+   "weight": 3,
+   "tags": []
+  },
+  "beachflow": {
+   "spec": {
+    "pad": 2.6,
+    "fringe": "side",
+    "back": "wavy",
+    "texture": "wavy",
+    "extra": [
+     "frosted"
+    ]
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "surfer": {
+   "spec": {
+    "pad": 2.8,
+    "fringe": "curtain",
+    "back": "shoulder",
+    "texture": "wavy"
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "garageflow": {
+   "spec": {
+    "pad": 3.0,
+    "fringe": "choppy",
+    "back": "long",
+    "texture": "spiky"
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "tuckflow": {
+   "spec": {
+    "pad": 1.8,
+    "fringe": "side",
+    "back": "flow",
+    "texture": "strands",
+    "extra": [
+     "flick"
+    ]
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "mullet": {
+   "spec": {
+    "pad": 1.6,
+    "fringe": "short",
+    "back": "mullet",
+    "texture": "strands"
+   },
+   "weight": 4,
+   "tags": []
+  },
+  "businessmullet": {
+   "spec": {
+    "pad": 1.2,
+    "fringe": "side",
+    "back": "mullet",
+    "texture": "strands"
+   },
+   "weight": 3,
+   "tags": []
+  },
+  "curlymullet": {
+   "spec": {
+    "pad": 2.4,
+    "curls": 2.4,
+    "fringe": "choppy",
+    "back": "curlymullet",
+    "texture": "curly"
+   },
+   "weight": 3,
+   "tags": []
+  },
+  "rockmullet": {
+   "spec": {
+    "pad": 2.0,
+    "fringe": "choppy",
+    "back": "mullet",
+    "spikes": [
+     5,
+     3,
+     2.4,
+     215,
+     325
+    ],
+    "texture": "spiky"
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "modernmullet": {
+   "spec": {
+    "pad": 2.0,
+    "sides": "fade",
+    "topw": 0.8,
+    "fringe": "choppy",
+    "back": "mullet",
+    "texture": "wavy"
+   },
+   "weight": 3,
+   "tags": []
+  },
+  "minimullet": {
+   "spec": {
+    "pad": 1.4,
+    "fringe": "short",
+    "back": "flow",
+    "texture": "strands",
+    "sb": 33
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "permmullet": {
+   "spec": {
+    "pad": 3.0,
+    "curls": 3.0,
+    "fringe": "choppy",
+    "back": "curlymullet",
+    "texture": "curly"
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "skullet": {
+   "spec": {
+    "crown": "bald",
+    "back": "mullet",
+    "texture": "strands"
+   },
+   "weight": 1.5,
+   "tags": [
+    "bad"
+   ]
+  },
+  "waterfall": {
+   "spec": {
+    "pad": 1.4,
+    "fringe": "slick",
+    "back": "long",
+    "texture": "strands",
+    "sides": "fade",
+    "topw": 0.9
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "tophatmullet": {
+   "spec": {
+    "pad": 0.8,
+    "flat": 5,
+    "back": "mullet",
+    "texture": "buzz"
+   },
+   "weight": 1.2,
+   "tags": [
+    "bad"
+   ]
+  },
+  "hockeyhair": {
+   "spec": {
+    "pad": 2.0,
+    "fringe": "side",
+    "back": "mullet",
+    "texture": "wavy",
+    "extra": [
+     "flick"
+    ]
+   },
+   "weight": 4,
+   "tags": []
+  },
+  "rattail": {
+   "spec": {
+    "pad": 1.0,
+    "fringe": "short",
+    "texture": "buzz",
+    "extra": [
+     "rattail"
+    ]
+   },
+   "weight": 0.6,
+   "tags": [
+    "bad"
+   ]
+  },
+  "longstraight": {
+   "spec": {
+    "pad": 1.8,
+    "fringe": "middle",
+    "back": "long",
+    "texture": "strands"
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "longmiddle": {
+   "spec": {
+    "pad": 1.6,
+    "fringe": "curtain",
+    "back": "verylong",
+    "texture": "strands"
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "longwavy": {
+   "spec": {
+    "pad": 2.6,
+    "fringe": "side",
+    "back": "wavy",
+    "texture": "wavy"
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "longcurly": {
+   "spec": {
+    "pad": 3.0,
+    "curls": 2.8,
+    "back": "curlymullet",
+    "texture": "curly",
+    "fringe": "choppy"
+   },
+   "weight": 1.2,
+   "tags": []
+  },
+  "ponytail": {
+   "spec": {
+    "pad": 1.0,
+    "fringe": "slick",
+    "texture": "strands",
+    "extra": [
+     "ponytail"
+    ]
+   },
+   "weight": 1.2,
+   "tags": []
+  },
+  "manbun": {
+   "spec": {
+    "pad": 1.0,
+    "fringe": "slick",
+    "texture": "strands",
+    "extra": [
+     "manbun"
+    ]
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "topknot": {
+   "spec": {
+    "pad": 0.8,
+    "fringe": "slick",
+    "texture": "strands",
+    "extra": [
+     "topknot"
+    ],
+    "sides": "fade",
+    "topw": 0.75
+   },
+   "weight": 1.2,
+   "tags": [
+    "wild"
+   ]
+  },
+  "halfbun": {
+   "spec": {
+    "pad": 1.4,
+    "fringe": "slick",
+    "back": "long",
+    "texture": "strands",
+    "extra": [
+     "halfbun"
+    ]
+   },
+   "weight": 1,
+   "tags": []
+  },
+  "verylong": {
+   "spec": {
+    "pad": 1.8,
+    "fringe": "middle",
+    "back": "verylong",
+    "texture": "strands"
+   },
+   "weight": 0.8,
+   "tags": []
+  },
+  "grunge": {
+   "spec": {
+    "pad": 2.6,
+    "fringe": "curtain",
+    "back": "long",
+    "texture": "spiky"
+   },
+   "weight": 1,
+   "tags": []
+  },
+  "viking": {
+   "spec": {
+    "pad": 1.2,
+    "sides": "shaved",
+    "topw": 0.55,
+    "back": "long",
+    "fringe": "slick",
+    "extra": [
+     "braids"
+    ]
+   },
+   "weight": 0.8,
+   "tags": [
+    "wild"
+   ]
+  },
+  "braids": {
+   "spec": {
+    "pad": 1.2,
+    "fringe": "slick",
+    "texture": "cornrows",
+    "extra": [
+     "braids"
+    ]
+   },
+   "weight": 0.8,
+   "tags": []
+  },
+  "curlytop": {
+   "spec": {
+    "pad": 2.0,
+    "curls": 2.4,
+    "fringe": "choppy",
+    "texture": "curly"
+   },
+   "weight": 3,
+   "tags": []
+  },
+  "curlymop": {
+   "spec": {
+    "pad": 2.8,
+    "curls": 3.0,
+    "fringe": "bowl",
+    "texture": "curly"
+   },
+   "weight": 2.5,
+   "tags": []
+  },
+  "ringlets": {
+   "spec": {
+    "pad": 2.4,
+    "curls": 2.2,
+    "fringe": "spikybangs",
+    "texture": "curly",
+    "back": "shoulder"
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "afro": {
+   "spec": {
+    "afro": 7,
+    "texture": "curly"
+   },
+   "weight": 1.2,
+   "tags": []
+  },
+  "miniafro": {
+   "spec": {
+    "afro": 3,
+    "texture": "curly"
+   },
+   "weight": 1.8,
+   "tags": []
+  },
+  "hightop": {
+   "spec": {
+    "hightop": 11,
+    "texture": "curly"
+   },
+   "weight": 0.8,
+   "tags": []
+  },
+  "twists": {
+   "spec": {
+    "pad": 2.4,
+    "texture": "dreads",
+    "fringe": "choppy"
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "shortdreads": {
+   "spec": {
+    "pad": 2.6,
+    "texture": "dreads",
+    "fringe": "spikybangs",
+    "back": "shoulder"
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "longdreads": {
+   "spec": {
+    "pad": 2.6,
+    "texture": "dreads",
+    "back": "dreads",
+    "fringe": "choppy"
+   },
+   "weight": 1,
+   "tags": []
+  },
+  "cornrows": {
+   "spec": {
+    "pad": 0.8,
+    "texture": "cornrows",
+    "fringe": "slick"
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "perm": {
+   "spec": {
+    "pad": 3.2,
+    "curls": 3.2,
+    "texture": "curly",
+    "fringe": "choppy"
+   },
+   "weight": 1.2,
+   "tags": []
+  },
+  "jheri": {
+   "spec": {
+    "pad": 2.6,
+    "curls": 2.4,
+    "texture": "curly",
+    "back": "curlymullet",
+    "extra": [
+     "wet"
+    ]
+   },
+   "weight": 0.6,
+   "tags": [
+    "bad"
+   ]
+  },
+  "bowlcut": {
+   "spec": {
+    "pad": 1.4,
+    "fringe": "bowl",
+    "texture": "strands"
+   },
+   "weight": 2,
+   "tags": [
+    "bad"
+   ]
+  },
+  "mushroom": {
+   "spec": {
+    "pad": 2.6,
+    "fringe": "bowl",
+    "texture": "smooth"
+   },
+   "weight": 1.2,
+   "tags": [
+    "bad"
+   ]
+  },
+  "receding": {
+   "spec": {
+    "pad": 1.2,
+    "fringe": "receding",
+    "texture": "strands"
+   },
+   "weight": 4,
+   "tags": [
+    "bad"
+   ]
+  },
+  "deeprecede": {
+   "spec": {
+    "pad": 1.0,
+    "fringe": "deeprecede",
+    "texture": "strands"
+   },
+   "weight": 2.5,
+   "tags": [
+    "bad"
+   ]
+  },
+  "monk": {
+   "spec": {
+    "crown": "bald",
+    "texture": "strands",
+    "sb": 31
+   },
+   "weight": 1.2,
+   "tags": [
+    "bad"
+   ]
+  },
+  "badcombover": {
+   "spec": {
+    "crown": "thin",
+    "fringe": "side",
+    "texture": "strands"
+   },
+   "weight": 1.2,
+   "tags": [
+    "bad"
+   ]
+  },
+  "baldfringe": {
+   "spec": {
+    "crown": "bald",
+    "fringe": "short",
+    "texture": "buzz"
+   },
+   "weight": 1.2,
+   "tags": [
+    "bad"
+   ]
+  },
+  "thinning": {
+   "spec": {
+    "crown": "thin",
+    "pad": 0.8,
+    "fringe": "receding",
+    "texture": "strands"
+   },
+   "weight": 2.5,
+   "tags": [
+    "bad"
+   ]
+  },
+  "widowspeak": {
+   "spec": {
+    "pad": 1.2,
+    "fringe": "widow",
+    "texture": "strands"
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "badperm": {
+   "spec": {
+    "pad": 3.4,
+    "curls": 3.4,
+    "crown": "thin",
+    "texture": "curly",
+    "fringe": "receding"
+   },
+   "weight": 0.8,
+   "tags": [
+    "bad"
+   ]
+  },
+  "bowlmullet": {
+   "spec": {
+    "pad": 1.4,
+    "fringe": "bowl",
+    "back": "mullet",
+    "texture": "strands"
+   },
+   "weight": 0.8,
+   "tags": [
+    "bad"
+   ]
+  },
+  "bedhead": {
+   "spec": {
+    "pad": 2.4,
+    "fringe": "choppy",
+    "spikes": [
+     6,
+     3,
+     2.0,
+     200,
+     340
+    ],
+    "texture": "spiky",
+    "extra": [
+     "cowlick"
+    ]
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "cowlick": {
+   "spec": {
+    "pad": 1.4,
+    "fringe": "short",
+    "texture": "strands",
+    "extra": [
+     "cowlick"
+    ]
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "selfcut": {
+   "spec": {
+    "pad": 1.4,
+    "fringe": "choppy",
+    "texture": "spiky",
+    "extra": [
+     "shavedline"
+    ]
+   },
+   "weight": 1,
+   "tags": [
+    "bad"
+   ]
+  },
+  "frostedtips": {
+   "spec": {
+    "pad": 1.8,
+    "fringe": "choppy",
+    "spikes": [
+     6,
+     3,
+     2.0,
+     210,
+     330
+    ],
+    "texture": "spiky",
+    "extra": [
+     "frosted"
+    ]
+   },
+   "weight": 1,
+   "tags": [
+    "bad"
+   ]
+  },
+  "bowlfade": {
+   "spec": {
+    "pad": 1.4,
+    "fringe": "bowl",
+    "sides": "fade",
+    "topw": 0.85,
+    "texture": "strands"
+   },
+   "weight": 0.8,
+   "tags": [
+    "bad"
+   ]
+  },
+  "spikyhero": {
+   "spec": {
+    "pad": 2.2,
+    "spikes": [
+     9,
+     8,
+     3.2,
+     190,
+     350
+    ],
+    "fringe": "spikybangs",
+    "texture": "spiky"
+   },
+   "weight": 1,
+   "tags": [
+    "anime"
+   ]
+  },
+  "duckback": {
+   "spec": {
+    "pad": 2.0,
+    "spikes": [
+     5,
+     7,
+     3.0,
+     300,
+     345
+    ],
+    "fringe": "spikybangs",
+    "texture": "spiky",
+    "back": "shoulder"
+   },
+   "weight": 0.8,
+   "tags": [
+    "anime"
+   ]
+  },
+  "tiltedspike": {
+   "spec": {
+    "pad": 2.0,
+    "spikes": [
+     4,
+     9,
+     3.6,
+     290,
+     335
+    ],
+    "fringe": "emo",
+    "texture": "spiky"
+   },
+   "weight": 0.8,
+   "tags": [
+    "anime"
+   ]
+  },
+  "superspikes": {
+   "spec": {
+    "pad": 2.4,
+    "spikes": [
+     7,
+     11,
+     3.6,
+     200,
+     340
+    ],
+    "fringe": "spikybangs",
+    "texture": "spiky",
+    "extra": [
+     "frosted"
+    ]
+   },
+   "weight": 0.5,
+   "tags": [
+    "anime",
+    "wild"
+   ]
+  },
+  "flamespike": {
+   "spec": {
+    "pad": 1.6,
+    "spikes": [
+     5,
+     10,
+     3.0,
+     240,
+     300
+    ],
+    "fringe": "widow",
+    "texture": "spiky"
+   },
+   "weight": 0.5,
+   "tags": [
+    "anime"
+   ]
+  },
+  "glossybowl": {
+   "spec": {
+    "pad": 1.6,
+    "fringe": "bowl",
+    "texture": "smooth",
+    "extra": [
+     "shine"
+    ]
+   },
+   "weight": 0.6,
+   "tags": [
+    "anime",
+    "bad"
+   ]
+  },
+  "pineapple": {
+   "spec": {
+    "pad": 0.8,
+    "fringe": "spikybangs",
+    "texture": "strands",
+    "extra": [
+     "pineapple"
+    ]
+   },
+   "weight": 0.6,
+   "tags": [
+    "anime"
+   ]
+  },
+  "messyspikes": {
+   "spec": {
+    "pad": 2.0,
+    "spikes": [
+     7,
+     5,
+     2.6,
+     200,
+     340
+    ],
+    "fringe": "spikybangs",
+    "texture": "spiky"
+   },
+   "weight": 1,
+   "tags": [
+    "anime"
+   ]
+  },
+  "longbangs": {
+   "spec": {
+    "pad": 2.0,
+    "fringe": "spikybangs",
+    "back": "shoulder",
+    "texture": "strands"
+   },
+   "weight": 1,
+   "tags": [
+    "anime"
+   ]
+  },
+  "emofringe": {
+   "spec": {
+    "pad": 2.0,
+    "fringe": "emo",
+    "back": "flow",
+    "texture": "strands"
+   },
+   "weight": 1,
+   "tags": [
+    "anime"
+   ]
+  },
+  "visualkei": {
+   "spec": {
+    "pad": 3.0,
+    "spikes": [
+     6,
+     6,
+     2.6,
+     210,
+     330
+    ],
+    "fringe": "emo",
+    "back": "long",
+    "texture": "spiky"
+   },
+   "weight": 0.4,
+   "tags": [
+    "anime",
+    "wild"
+   ]
+  },
+  "sideswoop": {
+   "spec": {
+    "pad": 2.0,
+    "fringe": "side",
+    "texture": "strands",
+    "extra": [
+     "sidespike"
+    ]
+   },
+   "weight": 1,
+   "tags": [
+    "anime"
+   ]
+  },
+  "ahoge": {
+   "spec": {
+    "pad": 1.8,
+    "fringe": "spikybangs",
+    "texture": "strands",
+    "extra": [
+     "ahoge"
+    ]
+   },
+   "weight": 0.8,
+   "tags": [
+    "anime"
+   ]
+  },
+  "spikylong": {
+   "spec": {
+    "pad": 2.4,
+    "spikes": [
+     8,
+     6,
+     2.8,
+     190,
+     350
+    ],
+    "fringe": "spikybangs",
+    "back": "long",
+    "texture": "spiky"
+   },
+   "weight": 0.6,
+   "tags": [
+    "anime"
+   ]
+  },
+  "wildback": {
+   "spec": {
+    "pad": 2.2,
+    "spikes": [
+     6,
+     8,
+     3.0,
+     180,
+     230
+    ],
+    "fringe": "choppy",
+    "texture": "spiky"
+   },
+   "weight": 0.6,
+   "tags": [
+    "anime"
+   ]
+  },
+  "hedgehog": {
+   "spec": {
+    "pad": 1.8,
+    "spikes": [
+     11,
+     5,
+     2.4,
+     185,
+     355
+    ],
+    "fringe": "short",
+    "texture": "spiky"
+   },
+   "weight": 0.6,
+   "tags": [
+    "anime"
+   ]
+  },
+  "flametop": {
+   "spec": {
+    "pad": 1.4,
+    "spikes": [
+     5,
+     9,
+     2.6,
+     245,
+     295
+    ],
+    "fringe": "short",
+    "texture": "spiky",
+    "extra": [
+     "twotone"
+    ]
+   },
+   "weight": 0.5,
+   "tags": [
+    "anime",
+    "wild"
+   ]
+  },
+  "crownspikes": {
+   "spec": {
+    "pad": 1.4,
+    "spikes": [
+     7,
+     4,
+     2.0,
+     220,
+     320
+    ],
+    "fringe": "spikybangs",
+    "texture": "spiky"
+   },
+   "weight": 0.6,
+   "tags": [
+    "anime"
+   ]
+  },
+  "covereye": {
+   "spec": {
+    "pad": 2.2,
+    "fringe": "emo",
+    "texture": "strands",
+    "extra": [
+     "streak"
+    ]
+   },
+   "weight": 0.8,
+   "tags": [
+    "anime"
+   ]
+  },
+  "samurai": {
+   "spec": {
+    "pad": 0.8,
+    "crown": "bald",
+    "extra": [
+     "topknot"
+    ],
+    "texture": "strands"
+   },
+   "weight": 0.6,
+   "tags": [
+    "anime",
+    "wild"
+   ]
+  },
+  "ronin": {
+   "spec": {
+    "pad": 1.6,
+    "fringe": "spikybangs",
+    "back": "long",
+    "texture": "strands",
+    "extra": [
+     "ponytail"
+    ]
+   },
+   "weight": 0.6,
+   "tags": [
+    "anime"
+   ]
+  },
+  "scruffy": {
+   "spec": {
+    "pad": 2.4,
+    "fringe": "spikybangs",
+    "spikes": [
+     5,
+     3,
+     2.2,
+     200,
+     340
+    ],
+    "texture": "spiky",
+    "back": "flow"
+   },
+   "weight": 1,
+   "tags": [
+    "anime"
+   ]
+  },
+  "animecurtain": {
+   "spec": {
+    "pad": 2.2,
+    "fringe": "curtain",
+    "texture": "strands",
+    "extra": [
+     "ahoge"
+    ]
+   },
+   "weight": 1,
+   "tags": [
+    "anime"
+   ]
+  },
+  "sweptspike": {
+   "spec": {
+    "pad": 2.0,
+    "fringe": "side",
+    "spikes": [
+     4,
+     7,
+     3.0,
+     300,
+     350
+    ],
+    "texture": "spiky"
+   },
+   "weight": 0.8,
+   "tags": [
+    "anime"
+   ]
+  },
+  "bleachedtips": {
+   "spec": {
+    "pad": 1.8,
+    "fringe": "choppy",
+    "texture": "spiky",
+    "extra": [
+     "frosted"
+    ]
+   },
+   "weight": 1,
+   "tags": [
+    "wild"
+   ]
+  },
+  "twotone": {
+   "spec": {
+    "pad": 1.6,
+    "fringe": "side",
+    "texture": "strands",
+    "extra": [
+     "twotone"
+    ]
+   },
+   "weight": 0.8,
+   "tags": [
+    "wild"
+   ]
+  },
+  "dyedstreak": {
+   "spec": {
+    "pad": 1.8,
+    "fringe": "side",
+    "back": "flow",
+    "texture": "strands",
+    "extra": [
+     "streak"
+    ]
+   },
+   "weight": 0.8,
+   "tags": [
+    "wild"
+   ]
+  },
+  "shaveddesign": {
+   "spec": {
+    "pad": 0.7,
+    "texture": "buzz",
+    "sides": "fade",
+    "topw": 0.9,
+    "extra": [
+     "shavedline"
+    ]
+   },
+   "weight": 0.8,
+   "tags": [
+    "wild"
+   ]
+  },
+  "bandana": {
+   "spec": {
+    "pad": 1.6,
+    "back": "flow",
+    "texture": "strands",
+    "extra": [
+     "bandana"
+    ]
+   },
+   "weight": 0.8,
+   "tags": [
+    "wild"
+   ]
+  },
+  "headbandflow": {
+   "spec": {
+    "pad": 2.2,
+    "fringe": "choppy",
+    "back": "flow",
+    "texture": "wavy",
+    "extra": [
+     "headband"
+    ]
+   },
+   "weight": 1.5,
+   "tags": []
+  },
+  "bald": {
+   "spec": {
+    "crown": "bare"
+   },
+   "weight": 2,
+   "tags": []
+  },
+  "shinybald": {
+   "spec": {
+    "crown": "bare",
+    "extra": [
+     "shine"
+    ]
+   },
+   "weight": 1,
+   "tags": []
+  }
+ },
+ "facial_hair": {
+  "clean": {
+   "parts": [],
+   "weight": 32,
+   "tags": []
+  },
+  "stubblelight": {
+   "parts": [
+    "stubble1"
+   ],
+   "weight": 4,
+   "tags": []
+  },
+  "stubbleheavy": {
+   "parts": [
+    "stubble2"
+   ],
+   "weight": 3,
+   "tags": []
+  },
+  "fiveoclock": {
+   "parts": [
+    "shadow"
+   ],
+   "weight": 3,
+   "tags": []
+  },
+  "patchy": {
+   "parts": [
+    "patchy"
+   ],
+   "weight": 2,
+   "tags": [
+    "young"
+   ]
+  },
+  "pencil": {
+   "parts": [
+    "pencil"
+   ],
+   "weight": 0.8,
+   "tags": []
+  },
+  "chevron": {
+   "parts": [
+    "chevron"
+   ],
+   "weight": 1.5,
+   "tags": []
+  },
+  "painter": {
+   "parts": [
+    "painter"
+   ],
+   "weight": 0.8,
+   "tags": []
+  },
+  "walrus": {
+   "parts": [
+    "walrus"
+   ],
+   "weight": 1.0,
+   "tags": [
+    "vet"
+   ]
+  },
+  "horseshoe": {
+   "parts": [
+    "horseshoe"
+   ],
+   "weight": 0.8,
+   "tags": [
+    "vet"
+   ]
+  },
+  "handlebar": {
+   "parts": [
+    "handlebar"
+   ],
+   "weight": 0.6,
+   "tags": [
+    "vet"
+   ]
+  },
+  "fumanchu": {
+   "parts": [
+    "fumanchu"
+   ],
+   "weight": 0.4,
+   "tags": []
+  },
+  "pornstache": {
+   "parts": [
+    "pornstache"
+   ],
+   "weight": 1.0,
+   "tags": [
+    "vet"
+   ]
+  },
+  "soulpatch": {
+   "parts": [
+    "soulpatch"
+   ],
+   "weight": 0.8,
+   "tags": []
+  },
+  "goatee": {
+   "parts": [
+    "chevron",
+    "goatee"
+   ],
+   "weight": 1.5,
+   "tags": []
+  },
+  "vandyke": {
+   "parts": [
+    "pencil",
+    "vandyke"
+   ],
+   "weight": 1.0,
+   "tags": []
+  },
+  "anchor": {
+   "parts": [
+    "pencil",
+    "anchor"
+   ],
+   "weight": 0.8,
+   "tags": []
+  },
+  "chinstrap": {
+   "parts": [
+    "chinstrap"
+   ],
+   "weight": 0.8,
+   "tags": []
+  },
+  "chincurtain": {
+   "parts": [
+    "curtain"
+   ],
+   "weight": 0.5,
+   "tags": [
+    "vet"
+   ]
+  },
+  "shortbeard": {
+   "parts": [
+    "beard_short"
+   ],
+   "weight": 2.0,
+   "tags": []
+  },
+  "fullbeard": {
+   "parts": [
+    "beard_full"
+   ],
+   "weight": 1.8,
+   "tags": [
+    "vet"
+   ]
+  },
+  "boxed": {
+   "parts": [
+    "beard_boxed"
+   ],
+   "weight": 1.0,
+   "tags": []
+  },
+  "lumberjack": {
+   "parts": [
+    "beard_big"
+   ],
+   "weight": 0.8,
+   "tags": [
+    "vet"
+   ]
+  },
+  "playoff": {
+   "parts": [
+    "beard_mega"
+   ],
+   "weight": 0.6,
+   "tags": [
+    "vet"
+   ]
+  },
+  "muttonchops": {
+   "parts": [
+    "mutton"
+   ],
+   "weight": 0.6,
+   "tags": [
+    "vet"
+   ]
+  },
+  "friendlymutton": {
+   "parts": [
+    "mutton",
+    "chevron"
+   ],
+   "weight": 0.5,
+   "tags": [
+    "vet"
+   ]
+  },
+  "garibaldi": {
+   "parts": [
+    "beard_round"
+   ],
+   "weight": 0.5,
+   "tags": [
+    "vet"
+   ]
+  },
+  "ducktail": {
+   "parts": [
+    "beard_duck"
+   ],
+   "weight": 0.5,
+   "tags": []
+  },
+  "dali": {
+   "parts": [
+    "dali"
+   ],
+   "weight": 0.15,
+   "tags": [
+    "comic"
+   ]
+  },
+  "wizard": {
+   "parts": [
+    "beard_wizard"
+   ],
+   "weight": 0.15,
+   "tags": [
+    "comic",
+    "vet"
+   ]
+  },
+  "neckbeard": {
+   "parts": [
+    "neckbeard"
+   ],
+   "weight": 0.2,
+   "tags": [
+    "comic"
+   ]
+  },
+  "viking": {
+   "parts": [
+    "beard_viking"
+   ],
+   "weight": 0.2,
+   "tags": [
+    "comic",
+    "vet"
+   ]
+  }
+ },
+ "hides_mouth": [
+  "walrus"
+ ],
+ "paints": [
+  "none",
+  "clown",
+  "half",
+  "eyeblack"
+ ],
+ "marks": [
+  "none",
+  "scar",
+  "bandaid",
+  "shiner",
+  "earring"
+ ],
+ "collars": [
+  "crew",
+  "v",
+  "laced",
+  "turtle"
+ ],
+ "streak_colors": [
+  [
+   220,
+   40,
+   60
+  ],
+  [
+   60,
+   120,
+   240
+  ],
+  [
+   250,
+   240,
+   200
+  ],
+  [
+   160,
+   60,
+   220
+  ]
+ ],
+ "bandana_colors": [
+  [
+   200,
+   30,
+   40
+  ],
+  [
+   30,
+   60,
+   160
+  ],
+  [
+   30,
+   30,
+   36
+  ],
+  [
+   240,
+   240,
+   240
+  ]
+ ],
+ "headband_colors": [
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   210,
+   40,
+   50
+  ],
+  [
+   40,
+   80,
+   200
+  ]
+ ],
+ "guard_colors": [
+  [
+   80,
+   200,
+   250
+  ],
+  [
+   245,
+   245,
+   245
+  ],
+  [
+   240,
+   70,
+   70
+  ],
+  [
+   250,
+   220,
+   60
+  ]
+ ]
+}
